@@ -288,13 +288,13 @@ questions = [
         "answer": 1,
         "explanation": "'너무 ~해서 …하다'는 'so + 형용사/부사 + that + 주어 + 동사' 구문을 써.",
     },
-    {
+        {
         "q_type": "선택형",
         "num": 14,
         "points": 4,
         "area": "6과 · so•••that ↔ too•••to",
         "stem": "주어진 문장과 같은 뜻이 되도록 빈칸에 알맞은 것은?",
-        "box": r'"He was so tired that he couldn't study anymore."' + "\n" + r"→ He was __________ tired __________ study anymore.",
+        "box": "\"He was so tired that he couldn't study anymore.\"\n→ He was __________ tired __________ study anymore.",
         "choices": [
             "① so / to",
             "② too / to",
@@ -320,6 +320,7 @@ questions = [
         "answer": 1,
         "explanation": "(A) 지각동사 saw 뒤 목적격 보어로 동사원형 go, (B) '너무 ~해서 …하다'의 so ~ that이 자연스러워.",
     },
+
     {
         "q_type": "선택형",
         "num": 16,
