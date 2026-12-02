@@ -6,22 +6,26 @@ st.set_page_config(page_title="중2 영어 평가 문제지", page_icon="📝", 
 st.markdown(
     r"""
     <style>
+    st.markdown(
+    r"""
+    <style>
     .exam-sheet {
-        border: 2px solid #222;
+        border: 2px solid #4a5568;
         padding: 18px 22px;
         margin-bottom: 18px;
-        border-radius: 4px;
-        background-color: #fcfbf7;
-        color: #111;
+        border-radius: 6px;
+        background-color: #1a202c;
+        color: #f7fafc;
     }
     .exam-header-top {
         display: flex;
         justify-content: space-between;
-        border-bottom: 2px solid #222;
+        border-bottom: 2px solid #4a5568;
         padding-bottom: 8px;
         margin-bottom: 10px;
         font-weight: 700;
         font-size: 0.95rem;
+        color: #e2e8f0;
     }
     .exam-title {
         text-align: center;
@@ -29,29 +33,38 @@ st.markdown(
         font-weight: 800;
         margin: 6px 0 12px 0;
         letter-spacing: 1px;
+        color: #ffffff;
     }
     .exam-meta-box {
         display: flex;
         justify-content: space-between;
-        border-top: 1px solid #444;
-        border-bottom: 1px solid #444;
+        border-top: 1px solid #4a5568;
+        border-bottom: 1px solid #4a5568;
         padding: 6px 4px;
         font-size: 0.88rem;
+        color: #cbd5e0;
     }
     .q-header {
         font-weight: 700;
-        color: #1b365d;
+        color: #63b3ed;
         margin-bottom: 6px;
         font-size: 0.95rem;
     }
     .q-passage {
-        border-left: 3px solid #1b365d;
-        background-color: #f4f6f9;
-        padding: 10px 14px;
+        border-left: 4px solid #63b3ed;
+        background-color: #1e293b;
+        color: #f8fafc !important;
+        padding: 12px 14px;
         margin: 8px 0 12px 0;
-        font-size: 0.98rem;
+        font-size: 1rem;
         line-height: 1.65;
+        border-radius: 4px;
     }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
     </style>
     """,
     unsafe_allow_html=True,
