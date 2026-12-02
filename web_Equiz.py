@@ -343,7 +343,7 @@ questions = [
         "points": 4,
         "area": "7과 · 현재완료 용법 구별",
         "stem": "다음 문장의 밑줄 친 부분과 같은 용법으로 쓰인 것은?",
-        "box": r'"Jisu has broken her leg, so she can't play basketball."',
+        "box": r"'Jisu **has broken** her leg, so she can't play basketball.'",
         "choices": [
             "① Have you ever eaten tacos?",
             "② I have known him for three years.",
