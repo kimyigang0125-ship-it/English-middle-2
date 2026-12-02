@@ -2,11 +2,7 @@ import streamlit as st
 
 st.set_page_config(page_title="중2 영어 평가 문제지", page_icon="📝", layout="centered")
 
-# --- 학교 시험지 스타일 CSS ---
 st.markdown(
-    r"""
-    <style>
-    st.markdown(
     r"""
     <style>
     .exam-sheet {
@@ -65,10 +61,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
 
 # 시험지 상단 헤더
 st.markdown(
